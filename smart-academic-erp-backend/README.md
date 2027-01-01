@@ -101,3 +101,22 @@ This is a secure token-hash / 30-minute expiry flow for local testing. Configure
 - `Port 8080 already in use`: stop the other process or change `server.port`.
 - `401`: log in again; JWT is stored by the existing frontend Axios interceptor.
 - `403`: the signed-in role is not permitted to access that module or action.
+
+
+
+## Application Screenshots
+
+### Login Page
+![CampusFlow Login](Screenshots/Login.png)
+
+### Registration Page
+![CampusFlow Registration](Screenshots/Register_page.png)
+
+### Admin Dashboard
+![Admin Dashboard](Screenshots/Admin_Dashboard.png)
+
+### Faculty Dashboard
+![Faculty Dashboard](Screenshots/faculty_DashBoard.png)
+
+### Student Dashboard
+![Student Dashboard](Screenshots/Student_Dashboard.png)
